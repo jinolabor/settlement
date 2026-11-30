@@ -9,3 +9,7 @@
 ## 용어
 
 사무소 구성원은 '직원'이 아니라 'TEAM JINO'(구성원)로 쓴다.
+
+## 왼쪽 이동 막대
+
+로그인 포장본의 로더 스크립트에 풀린 본문 끝에 `<script src="/jino-nav.js">` 를 넣는 부분이 있다(TEAM JINO 다른 프로그램으로 가는 왼쪽 막대, 파일은 jinolabor/jinolabor.github.io 의 `jino-nav.js`). 포장본을 다시 만들 때 지우지 않는다(넣는 코드: 근로계약서 원본 저장소 `tools/sso.py` 의 `nav(html)`).
